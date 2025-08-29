@@ -1,7 +1,7 @@
 # Terms of Service
 **Effective Date:** August 12, 2025
 
-Thank you for using the EMS Assistant Bot ("the Bot"). By using this Bot, you agree to the following terms:
+Thank you for using the Skladník Bot ("the Bot"). By using this Bot, you agree to the following terms:
 
 1. **Purpose**  
    The Bot is designed for roleplay purposes within EMS departments on FiveM servers. It helps record shifts, activities, invoices, and related operations.
